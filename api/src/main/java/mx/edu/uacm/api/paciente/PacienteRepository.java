@@ -1,0 +1,7 @@
+package mx.edu.uacm.api.paciente;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface PacienteRepository extends JpaRepository<Paciente, Long> {
+}
+
